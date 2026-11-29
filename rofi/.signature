@@ -1,5 +1,5 @@
 untrusted comment: verify with /etc/ports/turquoise.pub
-RWTOjBUiTG/Uw9xhMPaYCFua6V89FwMzGj6nX5uF4TjlatcbHpD76EM4cbNWcItpi5JkzHWH2ja2ZrplxQvVbua0x9iuT3v9UAM=
-SHA256 (Pkgfile) = 6065e2455dc5d186a203091244fed56663eec291fd7e836b62d3b97a9f40bd73
+RWTOjBUiTG/Uw7C05QXOheO9i4xH5SAJCG5Q9Z9qvq70P/SOks0uOHO7djqmQyD1HcrH2KrQvEZhSx1EGwXRpRJSil6sqEfhRgE=
+SHA256 (Pkgfile) = b1c10d11f4f07e882b463cf038f9dd1772c539682aa5107bfc53c4bd375fbf96
 SHA256 (.footprint) = feae83ab4a7dbb22032569d1508bd229cf1a2c327f7ff586d67724807ab3372c
-SHA256 (rofi-2.1.1.tar.gz) = 5fe33afce841994eebfc0302ba869e7b9c035b97c26858fb0142a54a1627d3e4
+SHA256 (rofi-2.1.2.tar.gz) = f5321c8babb2c6cbecd133549f33fbeb62aa3051d8c191d62a2fa748f25d75d7
