@@ -1,0 +1,5 @@
+untrusted comment: verify with /etc/ports/turquoise.pub
+RWTOjBUiTG/Uw+RIvic5x9GhGD5r4dfijOC+vuB2v7oy9UV9nT2g0wCpDx1kanoDdwfPMrCulyAMzMdqAdXK9QTD3x0OhoUFAwM=
+SHA256 (Pkgfile) = 260a041ce9dc32d00bf14c986f3898fea10f115dbf2a4e3544bbb659be0225ae
+SHA256 (.footprint) = 81844fdcaa2a743a143584956898e5cde147043010a4df810bb51720863e890f
+SHA256 (libudfread-1.2.0.tar.gz) = adcce1190925f9d35a477757c5e3f0e221315d14d3d45b4ae62540ea0925f877

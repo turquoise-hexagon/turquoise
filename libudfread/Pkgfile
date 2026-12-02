@@ -1,0 +1,16 @@
+# Description : UDF reader
+# URL         : https://code.videolan.org/videolan/libudfread
+# Maintainer  : camille, camille at lzr dot pw
+
+name=libudfread
+version=1.2.0
+release=1
+source=("https://code.videolan.org/videolan/$name/-/archive/$version/$name-$version.tar.gz")
+
+build() {
+    cd "$name-$version"
+
+    meson setup build --prefix=/usr
+    meson compile -C build -j "${JOBS:-1}"
+    DESTDIR="$PKG" meson install -C build
+}
