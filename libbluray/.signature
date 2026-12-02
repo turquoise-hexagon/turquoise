@@ -1,5 +1,5 @@
 untrusted comment: verify with /etc/ports/turquoise.pub
-RWTOjBUiTG/Uw8QJkjgUqnON/QW8LyaIfdtzFXrciWeX5ZjQVBnL17TmlxM8H/LgTifbBJN+I8LYd1T0uQ3E4XuWup8/Hgg0dQo=
-SHA256 (Pkgfile) = 38e6fcb23e1d00ef48fe7f9e7753510d8123db21211c1ed690e313fe8d385ee4
+RWTOjBUiTG/Uw/Dm4+0nENSr7pCo92b/zgetW2FdSxaccoaQfUI2RLbzEWlbczHAZiEumVNZBLBvRV4m8XdublIQ1oHvHEmPXA4=
+SHA256 (Pkgfile) = 2ba838feab5a7d13929ffa8b88c49aaf6503cd0df02881f829bec8cc887d19d5
 SHA256 (.footprint) = bfbae7aa5a717003b5b3cb6e1752a2fcf437d31e2f330e2a8f4c95c2e890b0e6
-SHA256 (libbluray-1.5.0.tar.xz) = f676408e91a5d321abf8b8d4dfdae36205c297dab5c54c3ec519639025f474a2
+SHA256 (libbluray-1.5.2.tar.gz) = 71e9deaf29a208256ba70429fff003b37560a1d55f0ff5e6304573b239f13408
