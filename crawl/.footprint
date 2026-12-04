@@ -101,6 +101,7 @@ drwxr-xr-x	root/root	usr/share/crawl/dat/des/branches/
 -rw-r--r--	root/root	usr/share/crawl/dat/des/branches/orc.des
 -rw-r--r--	root/root	usr/share/crawl/dat/des/branches/pan.des
 -rw-r--r--	root/root	usr/share/crawl/dat/des/branches/shoals.des
+-rw-r--r--	root/root	usr/share/crawl/dat/des/branches/shoals_tiled_archipelago.des
 -rw-r--r--	root/root	usr/share/crawl/dat/des/branches/slime.des
 -rw-r--r--	root/root	usr/share/crawl/dat/des/branches/snake.des
 -rw-r--r--	root/root	usr/share/crawl/dat/des/branches/spider.des
@@ -156,6 +157,7 @@ drwxr-xr-x	root/root	usr/share/crawl/dat/des/portals/
 -rw-r--r--	root/root	usr/share/crawl/dat/des/portals/trove.des
 -rw-r--r--	root/root	usr/share/crawl/dat/des/portals/volcano.des
 -rw-r--r--	root/root	usr/share/crawl/dat/des/portals/wizlab.des
+-rw-r--r--	root/root	usr/share/crawl/dat/des/portals/xom_arena.des
 -rw-r--r--	root/root	usr/share/crawl/dat/des/portals/ziggurat.des
 drwxr-xr-x	root/root	usr/share/crawl/dat/des/serial/
 -rw-r--r--	root/root	usr/share/crawl/dat/des/serial/aquarium.des
