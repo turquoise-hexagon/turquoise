@@ -131,6 +131,7 @@ drwxr-xr-x	root/root	usr/lib/signal-desktop/resources/app.asar.unpacked/node_mod
 -rwxr-xr-x	root/root	usr/lib/signal-desktop/resources/app.asar.unpacked/node_modules/fs-xattr/build/Release/xattr.node
 -rw-r--r--	root/root	usr/lib/signal-desktop/resources/apparmor-profile
 -rw-r--r--	root/root	usr/lib/signal-desktop/resources/org.signalapp.enable-backups.policy
+-rw-r--r--	root/root	usr/lib/signal-desktop/resources/org.signalapp.link-device.policy
 -rw-r--r--	root/root	usr/lib/signal-desktop/resources/org.signalapp.plaintext-export.policy
 -rw-r--r--	root/root	usr/lib/signal-desktop/resources/org.signalapp.view-aep.policy
 -rw-r--r--	root/root	usr/lib/signal-desktop/resources/package-type
