@@ -1,5 +1,5 @@
 untrusted comment: verify with /etc/ports/turquoise.pub
-RWTOjBUiTG/Uw4BB13HJgR2R1rD3Tw4TtCr5ybKBC/Gx5i8j8MLyKXU6+8Ntvls/lXuXImZhr4GSfVd3xBtwh8GJb3HXGanp8w4=
-SHA256 (Pkgfile) = 429e950baa18341973002071e44d27a79b7abcec825670ec1c1f392776167c5e
+RWTOjBUiTG/Uw8PvSxH3NvcCaHZbiEuiSA5TgfQiLpHvr3DgbIxm9z7mX+hes/0KhxhQ1yz89qgp6rivy5/9u/pZTCooc61qBww=
+SHA256 (Pkgfile) = ac3d8765a709344c2a859259ebb172b962ea00aa4c9422fb95cb1cba5037a5d9
 SHA256 (.footprint) = 4769217ee99d48822ff312aa0d02e9e1b0b4c61461d56963f1cbf497360a3319
-SHA256 (td-setup-linux-x64-7.5.1.tar.xz) = 63978db83de7e174674db0318db3ad89ac5d7be355cd893c8101709583513485
+SHA256 (td-setup-linux-x64-7.5.2.tar.xz) = c7a750dab53ae250e778d7b9ed2980fc81c78b5e5330ba1343c121e98fc0406b
