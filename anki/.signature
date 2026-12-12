@@ -1,5 +1,5 @@
 untrusted comment: verify with /etc/ports/turquoise.pub
-RWTOjBUiTG/Uw8f7vX4pGZqybjDOd4gXRP0DGWlmjdssXOsSy7iGzILTk6biEtZhOC46BwKjkpONEnsDnzssDxsyY2yjiujCYAA=
-SHA256 (Pkgfile) = 84474d151092818def887c74ccf882e44b3228805a54bf9d43c173353c2d4316
-SHA256 (.footprint) = 0ce8b16309fbfd446cd0cb61a2a5e78b8b3b06537ed49885066716a5d2ab4d89
-SHA256 (anki-26.09.5-linux-x86_64.tar.zst) = fc8a5bfd2bb6cc577f14506378cfa65d1d48ede24fcb8b0d4440cead5f19526d
+RWTOjBUiTG/Uw+eL8Vc0CHXXMvygCUZvu5xDJn9o+8taUvHqoKH1kTnBFgMDFFda52oL4i3rT28iOmC/CiFi1GzAsBT0m5xvrQI=
+SHA256 (Pkgfile) = 58efa2bc54e36f3c788dddb598b0c0a625a27fd81b932b464d7423d6d1170271
+SHA256 (.footprint) = 4b50dd5faf0631d5679fa05567904dde873a6ab3f75483cb12bb1bb7e72f09b4
+SHA256 (anki-26.11-linux-x86_64.tar.zst) = ebdfa94c7f893c3c45ad9a1de67061350a364f56da3da843406cb65cd9813449
