@@ -113,10 +113,10 @@ drwxr-xr-x	root/root	usr/lib/signal-desktop/resources/
 drwxr-xr-x	root/root	usr/lib/signal-desktop/resources/app.asar.unpacked/
 drwxr-xr-x	root/root	usr/lib/signal-desktop/resources/app.asar.unpacked/node_modules/
 drwxr-xr-x	root/root	usr/lib/signal-desktop/resources/app.asar.unpacked/node_modules/@signalapp/
-drwxr-xr-x	root/root	usr/lib/signal-desktop/resources/app.asar.unpacked/node_modules/@signalapp/libsignal-client/
-drwxr-xr-x	root/root	usr/lib/signal-desktop/resources/app.asar.unpacked/node_modules/@signalapp/libsignal-client/prebuilds/
-drwxr-xr-x	root/root	usr/lib/signal-desktop/resources/app.asar.unpacked/node_modules/@signalapp/libsignal-client/prebuilds/linux-x64/
--rw-r--r--	root/root	usr/lib/signal-desktop/resources/app.asar.unpacked/node_modules/@signalapp/libsignal-client/prebuilds/linux-x64/@signalapp+libsignal-client.node
+drwxr-xr-x	root/root	usr/lib/signal-desktop/resources/app.asar.unpacked/node_modules/@signalapp/libsignal-client-linux/
+drwxr-xr-x	root/root	usr/lib/signal-desktop/resources/app.asar.unpacked/node_modules/@signalapp/libsignal-client-linux/prebuilds/
+drwxr-xr-x	root/root	usr/lib/signal-desktop/resources/app.asar.unpacked/node_modules/@signalapp/libsignal-client-linux/prebuilds/linux-x64/
+-rw-r--r--	root/root	usr/lib/signal-desktop/resources/app.asar.unpacked/node_modules/@signalapp/libsignal-client-linux/prebuilds/linux-x64/@signalapp+libsignal-client.node
 drwxr-xr-x	root/root	usr/lib/signal-desktop/resources/app.asar.unpacked/node_modules/@signalapp/ringrtc/
 drwxr-xr-x	root/root	usr/lib/signal-desktop/resources/app.asar.unpacked/node_modules/@signalapp/ringrtc/build/
 drwxr-xr-x	root/root	usr/lib/signal-desktop/resources/app.asar.unpacked/node_modules/@signalapp/ringrtc/build/linux/
