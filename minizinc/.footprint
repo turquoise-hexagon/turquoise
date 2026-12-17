@@ -366,8 +366,10 @@ drwxr-xr-x	root/root	usr/share/minizinc/std/experimental/on_restart/
 -rw-r--r--	root/root	usr/share/minizinc/std/fzn_all_disjoint.mzn
 -rw-r--r--	root/root	usr/share/minizinc/std/fzn_all_disjoint_reif.mzn
 -rw-r--r--	root/root	usr/share/minizinc/std/fzn_all_equal_int.mzn
+-rw-r--r--	root/root	usr/share/minizinc/std/fzn_all_equal_int_opt.mzn
 -rw-r--r--	root/root	usr/share/minizinc/std/fzn_all_equal_int_reif.mzn
 -rw-r--r--	root/root	usr/share/minizinc/std/fzn_all_equal_set.mzn
+-rw-r--r--	root/root	usr/share/minizinc/std/fzn_all_equal_set_opt.mzn
 -rw-r--r--	root/root	usr/share/minizinc/std/fzn_all_equal_set_reif.mzn
 -rw-r--r--	root/root	usr/share/minizinc/std/fzn_alldifferent_except.mzn
 -rw-r--r--	root/root	usr/share/minizinc/std/fzn_alldifferent_except_0.mzn
