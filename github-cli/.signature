@@ -1,5 +1,5 @@
 untrusted comment: verify with /etc/ports/turquoise.pub
-RWTOjBUiTG/UwzJfUg8FuYoyXIOFMJllN+QBsFD9G51ZTu4ahi6AgHpeWnuJ8IlGnuvOsIbvI1u2EfaeyTyDAJP7gqDbQqYsvwE=
-SHA256 (Pkgfile) = 8ded3f165d1feb846889104eada9ed6360cfa8db2569d5c03b0190943b988303
+RWTOjBUiTG/Uw9A1kQIgEb6O2ik6hPkKY7+oz/tLwWyH7RpdzIZGmAjYW/10nJvlq/SlUp6d7tD5K3oxbqwROg+0C3zlNwt/7wc=
+SHA256 (Pkgfile) = 69ed7e245fd4f304c22f83472b405bdf08e78c54d179f407e24469285d2314b5
 SHA256 (.footprint) = f3e81fe808b8f34ad856ebd97a842d4c684639b46a4f1b2068e2fa941fa0f064
-SHA256 (gh_2.107.0_linux_amd64.tar.gz) = 3ff57ee1d323cf8ccb836f8fa4e59b9490aec0ebf596478e90f2ddd796bbb270
+SHA256 (gh_2.108.0_linux_amd64.tar.gz) = 09e70fd99387e52be0194131aafbac111d3404970ccc0a936f77654bba5f691e
