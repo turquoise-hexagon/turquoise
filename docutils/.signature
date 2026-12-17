@@ -1,5 +1,5 @@
 untrusted comment: verify with /etc/ports/turquoise.pub
-RWTOjBUiTG/Uw39cPM1+GIBpolOM55M/KTcZS3BrQcnv908bjh4MdxgHFzca0AVT7tSzIOqbgYIlHlce5OSb5CeWKYMMA+5Xigc=
-SHA256 (Pkgfile) = 3e537332181e43f5171daee4bd626d53c35dee270efa10097777c0e53a816cec
-SHA256 (.footprint) = a98768c2edd1c9c4998d2eb2094bb6c91cf7a7a68ba5336ae0edaa78db3df048
-SHA256 (docutils-0.23.tar.gz) = 746f5060322511280a1e50eb76846ed6bf2342984b2ac04dc42caa1a8d78799e
+RWTOjBUiTG/UwwrYgyNP4Zkg4YWgY1fKbWWwwGW75cB+qmCVkuOX/RrcvOJ1gcy16cuSI6ceZqPsk2h6aNaBh67vd730vcMXfgo=
+SHA256 (Pkgfile) = d289f83d528c722577be310203697ba2ce60870a21d350d85f68cfa66ff07cc0
+SHA256 (.footprint) = 760672a0761535eb55cbe5ec9b3de9845b3ba97e005be31c22aaa6bfa1547172
+SHA256 (docutils-0.23.1.tar.gz) = 8a83ac8810e41228b6f20e96a183abd2460a1757f78e2603e3d4b31fe7d29622
